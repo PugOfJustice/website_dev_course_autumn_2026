@@ -228,10 +228,6 @@ ul {
         flex: 100%;
       }
     }
-    .media-query-box {
-      padding: 20px;
-      text-align: center;
-    }
     
     @media (max-width: 600px) {
       .media-query-box {
@@ -258,12 +254,6 @@ ul {
     gap: 40px;
 }
 
-.column {
-    flex: 1;
-    background-color: white;
-    padding: 25px;
-    border-radius: 20px;
-}
 .media-query-box {
     padding: 20px;
     text-align: center;
