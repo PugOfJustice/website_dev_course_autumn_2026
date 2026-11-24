@@ -7,52 +7,6 @@ body {
   margin: 0 auto;
 }
 
-.image-container {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-  align-items: center;
-}
-/* Nappi */
-
-.transition-button {
-  background-color: rgb(252, 252, 252);
-  padding: 10px 20px;
-  border: none;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-.transition-button:hover {
-  background-color: #fd8d04;
-}
-
-/* Animaatio */
-
-.animation-box {
-  width: 100px;
-  height: 100px;
-  background-color: #fd8d04;
-  margin: 20px auto;
-  font-size: 16px;
-  color: rgb(7, 0, 0);
-  text-align: center;
-  justify-content: center;
-  align-items: center;
-  display: flex;
-  border-radius: 10px;
-  animation: move 2s ease-in-out infinite alternate;
-}
-
-@keyframes move {
-  from {
-    transform: translateX(-100px);
-  }
-  to {
-    transform: translateX(100px);
-  }
-}
-
 /* Listat */
 ol {
   list-style-position: inside;
@@ -100,15 +54,14 @@ ul.pseudo-list {
 }
 
 /* Suodatin */
-
-.filter-image {
-  filter: grayscale(100%);
-  transition: filter 0.3s ease;
-}
-
-.filter-image:hover {
-  filter: grayscale(0%);
-}
+.mopo-image {
+  margin-right: 20px;
+  width: 500px;
+  height: auto;
+  border-radius: 10px;
+  max-width: 100%;
+  height: auto;
+  }
 
 /* Lainaus */
 
@@ -213,25 +166,10 @@ a {
   margin-top: 10px;
   margin-bottom: 10px;
 }
-.grid-container {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  grid-gap: 10px;
-}
 
-.grid-item {
-  background-color: #fd8d04;;
-  padding: 20px;
-  text-align: center;
-}
 ul {
   list-style-type: none;
   padding: 0;
-}
-.responsive-box {
-  padding: 20px;
-  text-align: center;
-  margin-top: 20px;
 }
 
 @media (max-width: 1000px) {
@@ -247,134 +185,34 @@ ul {
 
 }
 
-.box {
-  background-color: #fd8d04;;
-  padding: 20px;
-  text-align: center;
-  margin-top: 20px;
-}
-/* Sivun kaksipalstainen asettelu */
-.page-layout {
+/* Menu hässäkkä */
+.responsive-nav .nav-list {
     display: flex;
-    gap: 20px;
-    align-items: stretch;
-    text-align: left;
-}
-
-/* Vasen navigointipalkki */
-.sidebar {
-    width: 180px;
-    flex-shrink: 0;
-    background-color: #dce8f2;
-    padding: 20px;
-    border-radius: 10px;
-    box-sizing: border-box;
-}
-
-.sidebar ul {
     list-style: none;
-    padding: 0;
-    margin: 0;
-}
-
-.sidebar li {
-    margin-bottom: 15px;
-}
-
-.sidebar a {
-    color: #20364b;
-    text-decoration: none;
-}
-
-/* Oikea sisältöalue */
-.content {
-    flex: 1;
-    min-width: 0;
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-sizing: border-box;
-    text-align: center;
-}
-/* Kuuden ruudun ruudukko */
-.content .grid-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
-    width: 100%;
-}
-
-
-.content .grid-item {
-    background-color: #fd8d04;
-    padding: 20px;
-    border-radius: 5px;
-    text-align: center;
-}
-/* Flexboxin oma laatikko */
-.flex-panel {
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    margin-top: 20px;
-    border: 2px solid #333;
-}
-
-/* Flexbox-asettelu */
-.flex-container {
-    display: flex;
-    justify-content: flex-end;
-    gap: 10px;
-    align-items: center;
-}
-
-/* Yksittäiset Flexbox-laatikot */
-.flex-item {
-    background-color: #fd8d04;
-    padding: 20px;
-    border-radius: 5px;
-}
-/* Grid ja Flexbox vierekkäin */
-.content {
-    display: grid;
-    grid-template-columns: 2fr 1fr;
     gap: 20px;
-    flex: 1;
-    min-width: 0;
-    background-color: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-sizing: border-box;
+    margin-top: 10px;
+    margin-bottom: 10px;
 }
 
-/* Grid-ruudukko */
-.content .grid-container {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 10px;
+.responsive-nav .menu-toggle {
+    display: none;
 }
 
-/* Flexbox omaan laatikkoon */
-.flex-panel {
-    background-color: #e8e8e8;
-    padding: 15px;
-    border-radius: 10px;
-    border: 1px solid #333;
+@media (max-width: 600px) {
+    .responsive-nav .nav-list {
+        display: none;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .responsive-nav .menu-toggle {
+        display: block;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
 }
 
-/* Flexboxin laatikot */
-.flex-container {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.box {
-    background-color: #fd8d04;
-    padding: 20px;
-    border-radius: 5px;
-    text-align: center;
-}
+/* Responsiivinen columni */
 .responsive-container {
       display: flex;
       flex-wrap: wrap;
@@ -389,60 +227,8 @@ ul {
       .column {
         flex: 100%;
       }
-
-      .responsive-nav .nav-list {
-        display: flex;
-        list-style: none;
-      }
     }
-    
-    @media (max-width: 600px) {
-      .responsive-nav .nav-list {
-        display: none;
-      }
-    
-      .responsive-nav .menu-toggle {
-        display: block;
-      }
-    }
-    /* Navigointi vasempaan ylänurkkaan */
-.responsive-nav {
-    position: absolute;
-    top: 0;
-    left: 0;
-}
-
-/* Menu-painike */
-.menu-toggle {
-    padding: 10px 20px;
-    cursor: pointer;
-}
-
-/* Linkit piilossa oletuksena */
-.nav-list {
-    display: none;
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    background-color: lightblue;
-    min-width: 150px;
-}
-
-/* Linkkien ulkoasu */
-.nav-list li {
-    padding: 10px;
-}
-
-.nav-list a {
-    text-decoration: none;
-    color: black;
-}
-
-/* Hiiriefekti */
-.nav-list li:hover {
-    background-color: lightgray;
-}
-.media-query-box {
+    .media-query-box {
       padding: 20px;
       text-align: center;
     }
@@ -455,6 +241,32 @@ ul {
     
     @media (min-width: 601px) {
       .media-query-box {
-        background-color: lightblue;
+    background-color: #fd8d04;
       }
     }
+.column {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin-bottom: 20px;
+}
+.responsive-container {
+    display: flex;
+    gap: 40px;
+}
+
+.column {
+    flex: 1;
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+}
+.media-query-box {
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}

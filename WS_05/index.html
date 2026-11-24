@@ -4,113 +4,41 @@
     <link rel="stylesheet" href="style.css">
     <title>Hieno välilehti</title>
   </head>
-  <script>
-function toggleMenu() {
-    let menu = document.getElementById("navList");
-
-    if (menu.style.display === "block") {
-        menu.style.display = "none";
-    } else {
-        menu.style.display = "block";
-    }
-}
-</script>
   <body>
     <header>
       <h1>Workshop harjoittelu</h1>
     </header>
 
-    <!-- Vielä vasempi palkki -->
+<nav class="responsive-nav">
+  <button class="menu-toggle">☰ Menu</button>
+  <ul class="nav-list">
+    <li><a href="#">Home</a></li>
+    <li><a href="#">About</a></li>
+    <li><a href="#">Contact</a></li>
+  </ul>
+</nav>
+
+    <!-- Column -->
      <div class="responsive-container">
       <div class="column">Column 1 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</div>
       <div class="column">Column 2 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa</div>
     </div>
-
     
 <div class="media-query-box">Resize the window to see the effect</div>
-
-
-   <nav class="responsive-nav">
-    <button class="menu-toggle" onclick="toggleMenu()">☰ Menu</button>
-
-    <ul class="nav-list" id="navList">
-        <li><a href="#">Täällä</a></li>
-        <li><a href="#">Harjoittelin</a></li>
-        <li><a href="#">Jawaa ja uusia nappeja</a></li>
-    </ul>
-</nav>
-
-
-    <!-- Vasen sisältöalue -->
-    <div class="page-layout">
-      <!-- Vasen navigointipalkki -->
-      <aside class="sidebar">
-        <nav>
-          <ul>
-            <li><a href="#about">About</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#contact">Contact</a></li>
-          </ul>
-        </nav>
-      </aside>
-
       <!-- Oikeanpuoleinen sisältöalue -->
-      <main class="content">
-        <div class="grid-container">
-          <div class="grid-item">1</div>
-          <div class="grid-item">2</div>
-          <div class="grid-item">3</div>
-          <div class="grid-item">4</div>
-          <div class="grid-item">5</div>
-          <div class="grid-item">6</div>
-        </div>
 
         <section id="about">
           <h2>About Me</h2>
           <p>Olen motivoitunut opettelemaan IT-juttuja mutta olen hidas siinä ja se on vaikeaa.</p>
         </section>
-      </main>
+    
 
-      <!-- Oikeanpuoleinen sisältöalue -->
-      <div class="flex-panel">
-        <h2>Flexbox Example</h2>
-        <div class="flex-container">
-          <div class="flex-item">Box 1</div>
-          <div class="flex-item">Box 2</div>
-          <div class="flex-item">Box 3</div>
-        </div>
-      </div>
-    </div>
 
     <!--kuvan asettelu-->
-    <p>Peak dog physique ja kissa joka epäilee. Koske hiirelläsi</p>
-
-    <div class="image-container">
-      <img
-        src="https://thumbs.dreamstime.com/b/funny-pug-dog-grass-33268472.jpg"
-        alt="mopsi"
-        class="filter-image"
-        width="200"
-        height="200"
-      >
-      <img
-        src="images.jpg"
-        alt="Catter"
-        class="filter-image"
-        width="200"
-        height="200"
-      >
-    </div>
-    <div class="responsive-box">
-    <span class="iso palikka">Vaihda sivun kokoa niin näet hassun jutun</span>
-    </div>
-    <br>
-    <button class="transition-button">hoover me</button>
-
-    <div class="animation-box">Et saa mua kiinni C:</div>
+    <img src="mopo.webp" alt="Mopo" class="mopo-image">
 
     <blockquote class="quote">
-      Se on semmone fifty sixty, että se on semmone fifty sixty.
+      Jos ei jaksa, niin koittakaa vaan jaksaa.
     </blockquote>
 
     <!--Sisältö ja listat-->
