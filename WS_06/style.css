@@ -1,0 +1,74 @@
+.mopo-image {
+  width: 40%;
+  height: auto;
+  border-radius: 10px;
+}
+
+body {
+background-color: #f9f8f8;
+text-align: center;
+}
+.content-box ol {
+  text-align: center;
+  display: inline-block;
+  margin: 0 auto;
+  padding: 0;
+  list-style-position: inside;
+}
+.content-box ul {
+  text-align: center;
+  display: inline-block;
+  margin: 0 auto;
+  padding: 0;
+  list-style-position: inside;
+}
+.pseudo-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  text-align: center;
+}
+.responsive-navbar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #333;
+  padding: 10px;
+}
+.responsive-nav li {
+  display: inline-block;
+  margin: 0 10px;
+  text-align: center;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  text-align: center;
+}
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+form {
+  width: 80%;
+  margin: 20px auto;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+}
+.card {
+margin: 0 auto;
+margin-top: 50px;
+margin-bottom: 50px;
+}
+
+.container {
+margin-bottom: 40px;
+margin-top: 40px;
+}
