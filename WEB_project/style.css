@@ -51,3 +51,40 @@ button.sidebar-toggle {
     color: white;
     border-color: #79552f;
 }
+.oma-navbar{
+background-color: #F5DEB3;
+border-radius:3px;
+}
+.koira {
+    float: right;
+    margin-right: 20px;
+}
+
+.koira img {
+    width: 350px;
+    height: auto;
+}
+.offcanvas{
+background-color: #F5DEB3;
+}
+
+.kroppa{
+margin-left: 15px;
+margin-right: 40px;
+}
+
+.titteli {
+margin-top: 20px;
+margin-left: 20px;
+}
+
+
+.noppa {
+    width: 100%;
+    text-align: center;
+}
+
+.noppa img {
+    max-width: 100%;
+    height: auto;
+}
