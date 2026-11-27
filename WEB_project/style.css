@@ -1,10 +1,4 @@
-.sidebar-toggle {
-    position:fixed;
-    left:0;
-    top: 40%;
-    height: 200px;
-}
-
+/*kotisivun massa*/
 h1 {
     text-align:center;
     margin-top: 20px;
@@ -40,17 +34,7 @@ body {
     font-family: Georgia, serif;
     line-height: 1.8;
 }
-button.sidebar-toggle {
-    background-color: #382719;
-    border-color: #79552f;
-    color: #F5DEB3;
-    border-width:3px;
-}
-.sidebar-toggle:hover {
-    background-color: rgba(245, 222, 179, 0.9);
-    color: white;
-    border-color: #79552f;
-}
+
 .oma-navbar{
     background-color: #F5DEB3;
     border-radius:3px;
@@ -64,6 +48,11 @@ button.sidebar-toggle {
     width: 350px;
     height: auto;
 }
+
+
+
+/*sivupaneeli ja sen sisältö*/
+
 .offcanvas{
     background-color: #F5DEB3;
 }
@@ -89,4 +78,21 @@ button.sidebar-toggle {
 .noppa img {
     max-width: 100%;
     height: auto;
+}
+.sidebar-toggle {
+    position:fixed;
+    left:0;
+    top: 40%;
+    height: 200px;
+}
+button.sidebar-toggle {
+    background-color: #382719;
+    border-color: #79552f;
+    color: #F5DEB3;
+    border-width:3px;
+}
+.sidebar-toggle:hover {
+    background-color: rgba(245, 222, 179, 0.9);
+    color: white;
+    border-color: #79552f;
 }
