@@ -1,21 +1,21 @@
 .sidebar-toggle {
-position:fixed;
-left:0;
-top:50%;
-height: 200px;
+    position:fixed;
+    left:0;
+    top: 40%;
+    height: 200px;
 }
 
 h1 {
-text-align:center;
-margin-top: 20px;
+    text-align:center;
+    margin-top: 20px;
 }
 
 p {
-max-width: 600px;
-margin: 0;
-margin-left:auto;
-margin-right:auto;
-margin-top:50px;
+    max-width: 600px;
+    margin: 0;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:50px;
 
 }
 body {
@@ -52,8 +52,8 @@ button.sidebar-toggle {
     border-color: #79552f;
 }
 .oma-navbar{
-background-color: #F5DEB3;
-border-radius:3px;
+    background-color: #F5DEB3;
+    border-radius:3px;
 }
 .koira {
     float: right;
@@ -65,17 +65,19 @@ border-radius:3px;
     height: auto;
 }
 .offcanvas{
-background-color: #F5DEB3;
+    background-color: #F5DEB3;
 }
 
 .kroppa{
-margin-left: 15px;
-margin-right: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 15px;
+    margin-right: 40px;
 }
 
 .titteli {
-margin-top: 20px;
-margin-left: 20px;
+    font-family:'Times New Roman', Times, serif;
+    margin-top: 20px;
+    margin-left: 20px;
 }
 
 
