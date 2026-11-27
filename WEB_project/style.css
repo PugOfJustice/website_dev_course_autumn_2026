@@ -4,3 +4,50 @@ left:0;
 top:50%;
 height: 200px;
 }
+
+h1 {
+text-align:center;
+margin-top: 20px;
+}
+
+p {
+max-width: 600px;
+margin: 0;
+margin-left:auto;
+margin-right:auto;
+margin-top:50px;
+
+}
+body {
+    background-image: url("paperi.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.text-box {
+    background-color: rgba(245, 222, 179, 0.9);
+
+    padding: 30px;
+    margin: 40px auto;
+
+    max-width: 800px;
+
+    border: 3px solid #79552f;
+    border-radius: 12px;
+
+    color: #382719;
+    font-family: Georgia, serif;
+    line-height: 1.8;
+}
+button.sidebar-toggle {
+    background-color: #382719;
+    border-color: #79552f;
+    color: #F5DEB3;
+    border-width:3px;
+}
+.sidebar-toggle:hover {
+    background-color: rgba(245, 222, 179, 0.9);
+    color: white;
+    border-color: #79552f;
+}
