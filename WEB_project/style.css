@@ -1,6 +1,18 @@
-/*kotisivun massa*/
+/*Sivun massa ja linkit*/
 h1 {
     text-align:center;
+    margin-top: 20px;
+
+}
+
+.mopsilinkki{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large
+}
+
+h2{
+    text-align: center;
     margin-top: 20px;
 }
 
@@ -11,6 +23,12 @@ p {
     margin-right:auto;
     margin-top:50px;
 
+}
+.carousel-item{
+    background-color: #F5DEB3;
+    border-width: 3px;
+    border-color: #79552f;
+    border-style: solid;
 }
 body {
     background-image: url("paperi.jpg");
@@ -47,6 +65,25 @@ body {
 .koira img {
     width: 350px;
     height: auto;
+}
+.navbar-link {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+/* Koti-painikkeen oma tyyli */
+.navbar-link {
+    background-color: #79552f;
+    border-radius: 10px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    margin-right: 15px;
+}
+
+.navbar-link:hover {
+    background-color: #79552f;
+    color: white;
 }
 
 
@@ -96,4 +133,12 @@ button.sidebar-toggle {
     color: white;
     border-color: #79552f;
 }
+.carousel {
+    max-width: 800px;
+    margin: 30px auto;
+}
 
+.carousel img {
+    height: 450px;
+    object-fit: contain;
+}

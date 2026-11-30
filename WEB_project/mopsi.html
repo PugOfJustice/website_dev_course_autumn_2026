@@ -40,7 +40,7 @@
 <!-- yläkulman navbar -->
     <nav class="navbar navbar-expand-lg oma-navbar">
   <div class="container-fluid">
-    <a class="navbar-brand" href="#">Koti</a>
+    <a class="navbar-link" href="index.html">Koti</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -50,7 +50,7 @@
           <a class="nav-link active" aria-current="page" href="#">Labradorinnoutaja</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="mopsi.html">Mopsi</a>
+          <a class="nav-link mopsilinkki" href="mopsi.html">Mopsi</a>
         </li>
         <li class="nav-item">
          <a class="nav-link active" aria-current="page" href="#">Newfoundlandsinkoira</a>
@@ -62,9 +62,35 @@
     </div>
   </div>
 </nav>
-
+<div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <h2>Mopsi</h2>
+      <img src="tahvo.png" class="d-block w-100" alt="tahvo">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="..." class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
 <div class="text-box">
-    <h1>Verkkosivuprojektini koirista</h1>
+    <h1>Mopsi fantasiassa</h1>
 
     <div class="koira">
     <img src="pelikoira.png" alt="Koira fantasiaseikkailussa">
