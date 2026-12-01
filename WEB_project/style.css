@@ -1,7 +1,7 @@
-/*Sivun massa ja linkit*/
+/*Sivun massa*/
 h1 {
     text-align:center;
-    margin-top: 20px;
+    margin-top: 40px;
 
 }
 
@@ -24,12 +24,14 @@ p {
     margin-top:50px;
 
 }
-.carousel-item{
-    background-color: #F5DEB3;
-    border-width: 3px;
-    border-color: #79552f;
-    border-style: solid;
+
+h3 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', Times, serif;
 }
+
 body {
     background-image: url("paperi.jpg");
     background-size: cover;
@@ -53,10 +55,6 @@ body {
     line-height: 1.8;
 }
 
-.oma-navbar{
-    background-color: #F5DEB3;
-    border-radius:3px;
-}
 .koira {
     float: right;
     margin-right: 20px;
@@ -66,25 +64,71 @@ body {
     width: 350px;
     height: auto;
 }
-.navbar-link {
-    color: white;
+
+/* NAVBAR */
+.oma-navbar {
+    background-color: #F5DEB3;
+    border-radius: 3px;
+}
+
+/* Kaikki navbarin linkit */
+.oma-navbar .nav-link,
+.oma-navbar .navbar-link {
+    color: #382719;
     text-decoration: none;
-    padding: 10px 20px;
+    padding: 10px 8px;
+    transition: 0.3s;
 }
 
-/* Koti-painikkeen oma tyyli */
-.navbar-link {
-    background-color: #79552f;
-    border-radius: 10px;
+/* Linkkien välit */
+.oma-navbar .navbar-nav {
+    gap: 20px;
+}
+
+/* Linkkien hover-efekti */
+.oma-navbar .nav-link:hover {
+    color: #79552f;
+    transform: scale(1.05);
+}
+
+/* Koti-painike */
+.koti-painike {
+    background-color: #382719;
+    border: 3px solid #79552f;
+    border-radius: 15px;
+    color: #F5DEB3 !important;
+    padding: 10px 20px !important;
     font-weight: bold;
-    font-family: 'Times New Roman', Times, serif;
-    margin-right: 15px;
+    margin-right: 20px;
 }
 
-.navbar-link:hover {
-    background-color: #79552f;
-    color: white;
+.koti-painike:hover {
+    background-color: rgba(245, 222, 179, 0.9);
+    color: #79552f !important;
+    transform: scale(1.02);
 }
+.lomake {
+    text-align: center;
+}
+textarea {
+    display: block;
+    width: 50%;
+    min-height: 150px;
+    margin: auto;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: #F5DEB3;
+    border: 2px solid #79552f;
+    border-color: #79552f;
+    
+}
+.form-container input,
+.form-container textarea {
+    background-color: #F5DEB3;
+    border: 2px solid #79552f;
+    border-color: #79552f;
+}
+
 
 
 
@@ -130,7 +174,7 @@ button.sidebar-toggle {
 }
 .sidebar-toggle:hover {
     background-color: rgba(245, 222, 179, 0.9);
-    color: white;
+    color: rgb(255, 255, 255);
     border-color: #79552f;
 }
 .carousel {
@@ -139,6 +183,6 @@ button.sidebar-toggle {
 }
 
 .carousel img {
-    height: 450px;
+    height: 400px;
     object-fit: contain;
 }
