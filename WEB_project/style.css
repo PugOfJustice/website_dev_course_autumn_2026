@@ -4,6 +4,12 @@ h1 {
     margin-top: 40px;
 
 }
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
 
 .mopsilinkki{
     color: black;
@@ -185,4 +191,96 @@ button.sidebar-toggle {
 .carousel img {
     height: 400px;
     object-fit: contain;
+}
+
+/* MAGIC EFFECT tehty AI avulla */
+.magic-effect {
+    float: right;
+    position: relative;
+    z-index: 1;
+
+    width: 150px;
+    height: 150px;
+    margin: 20px 40px 20px 0;
+    margin-top: 150px;
+    margin-bottom: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+
+    border: 2px solid #FFD477;
+    border-radius: 50%;
+
+    color: #efcb00;
+    font-size: 55px;
+    text-align: center;
+    line-height: 85px;
+
+    box-shadow:
+        0 0 10px #fff53c,
+        inset 0 0 10px #ffcc00;
+
+    shape-outside: circle(50%);
+
+    background: radial-gradient(
+        circle,
+        rgba(255, 245, 194, 0.7) 0%,
+        rgba(214, 164, 66, 0.4) 45%,
+        rgba(128, 85, 31, 0.2) 100%
+    );
+
+    animation: magic-spin 30s linear infinite,
+               magic-glow 3s ease-in-out infinite alternate;
+}
+
+/* Pyörimisliike */
+@keyframes magic-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Kultainen hehkuminen */
+@keyframes magic-glow {
+    from {
+        box-shadow:
+            0 0 5px #D6A442,
+            inset 0 0 5px #FFE08A;
+    }
+    to {
+        box-shadow:
+            0 0 18px #FFD477,
+            inset 0 0 12px #FFF5C2;
+    }
+}
+.magic-rays {
+    position: absolute;
+    inset: -35px;
+    border-radius: 50%;
+    pointer-events: none;
+
+    background: repeating-conic-gradient(
+        #FFD477 0deg 1deg,
+        transparent 1deg 45deg
+    );
+
+    mask-image: radial-gradient(
+        circle,
+        transparent 0% 55%,
+        black 65% 72%,
+        transparent 80%
+    );
+
+    animation: rays-spin 30s linear infinite;
+}
+
+@keyframes rays-spin {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
 }
