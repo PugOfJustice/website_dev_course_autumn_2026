@@ -114,6 +114,7 @@ h3 {
 .koira img {
     width: 350px;
     height: auto;
+    max-width: 100%;
 }
 
 /* NAVBAR */
@@ -272,6 +273,7 @@ button.sidebar-toggle {
 
 .carousel img {
     width: 100%;
+    max-width: 100%;
     height: 500px;
     object-fit: contain;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
@@ -409,6 +411,7 @@ button.sidebar-toggle {
 /* Karusellin kuvat */
 .video-container .carousel-item img {
     width: 100%;
+    max-width: 100%;
     height: 100%;
     object-fit: contain;
     filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
@@ -455,13 +458,7 @@ button.sidebar-toggle {
         0 0 40px black,
         4px 4px 8px black;
 }
-.huskykuva {
-    position: absolute;
-    top: 55% !important;
-    left: 15%;
-    transform: translate(-50%, -50%);
-    z-index: 3;
-}
+
 
 .pitvideo-teksti h1 {
     position: absolute;
@@ -490,6 +487,10 @@ button.sidebar-toggle {
 .video-overlay img {
     filter: drop-shadow(0 5px 20px rgba(0, 0, 0, 1));
 }
+.video-overlay.huskykuva {
+    top: 60%;
+}
+
 
 /* tekstit ja listat*/
 
@@ -528,6 +529,7 @@ button.sidebar-toggle {
     width: 40%;
     margin-left: 100px;
     margin-bottom: 100px;
+    font-size: 1.2rem
 }
 
 .mopsi-tekstivierekkain {
@@ -542,6 +544,10 @@ button.sidebar-toggle {
     width: 40%;
     margin-top: 40px;
     margin-left: 100px;
+    padding: 25px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
 }
 
 .mopsi-tekstilista h2 {
@@ -560,14 +566,8 @@ button.sidebar-toggle {
     width: 40%;
     margin-left: 100px;
     margin-bottom: 100px;
-    font-size: 1rem;
-}
-.mopsi-tekstivierekkain {
-    display: flex;
-    gap: 40px;
-    align-items: flex-start;
-    font-family: 'Times New Roman', Times, serif;
-    font-size: 1rem;
+    font-size: 1.2rem;
+
 }
 .husky-tekstivierekkain {
     display: flex;
@@ -597,5 +597,105 @@ button.sidebar-toggle {
     width: 40%;
     margin-left: 100px;
     margin-bottom: 100px;
-    font-size: 1rem;
+    font-size: 1.2rem;
+}
+
+/* RESPONSIIIVISUUS */
+@media (max-width: 768px) {
+
+    /* Tekstit allekkain */
+    .bull-tekstivierekkain,
+    .mopsi-tekstivierekkain,
+    .husky-tekstivierekkain {
+        flex-direction: column;
+    }
+    /* Sivupaneelin nappi pienellä näytöllä */
+@media (max-width: 768px) {
+    .sidebar-toggle {
+        height: 120px;
+        font-size: 0.8rem;
+        padding: 5px;
+        top: 40%;
+    }
+
+    button.sidebar-toggle {
+        border-width: 2px;
+    }
+
+    /* Tekstipalstat */
+    .bull-tekstivasen,
+    .bull-tekstilista,
+    .mopsi-tekstivasen,
+    .mopsi-tekstilista,
+    .husky-tekstivasen,
+    .husky-tekstilista {
+        width: 90%;
+        margin: 20px auto;
+        box-sizing: border-box;
+    }
+
+    /* Karuselli */
+    .carousel {
+        width: 100% !important;
+        margin-left: 0;
+    }
+
+    /* Kuvat */
+    .koira img,
+    .noppa img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    /* Videon korkeus */
+    .video-container {
+        height: 400px;
+    }
+    /* Tekstikenttä pienellä näytöllä */
+textarea {
+    width: 60%;
+    min-height: 120px;
+    font-size: 0.9rem;
+    padding: 8px;
+}
+
+    /* Videon päällä olevat otsikot */
+    .huskyvideo-teksti h1,
+    .pitvideo-teksti h1 {
+        font-size: 2rem;
+        top:40%
+    }
+   .mopsivideo-teksti h1 {
+    font-size: 2rem;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+ .mopsivideo-teksti {
+    font-size: 2rem;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+}
+    /* Husky- ja Pitbull-kuvat */
+    .huskykuva img,
+    .pitbullkuva img {
+        max-width: 45vw;
+        height: auto;
+    }
+
+    /* Husky-kuvan sijainti */
+    .video-overlay.huskykuva {
+        top: 70%;
+    }
+    .video-overlay.pitbullkuva{
+        top:70%;
+    }
+}
 }
