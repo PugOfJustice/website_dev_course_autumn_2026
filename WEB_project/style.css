@@ -25,6 +25,11 @@ footer {
     font-family: 'Times New Roman', Times, serif;
     font-size:large
 }
+.huskylinkki{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size:large
+}
 /*mopsi teksti*/
 
 .mopsi-textbox {
@@ -109,6 +114,7 @@ h3 {
     font-family: Georgia, serif;
     line-height: 1.8;
 }
+/* mopsivideotausta */
 
 .koira {
     float: right;
@@ -253,13 +259,23 @@ button.sidebar-toggle {
     border-color: #79552f;
 }
 .carousel {
-    width: 100%;
+    width: 60%;
     max-width: 100%;
-    margin: 0 auto;
+    margin: 0;
     padding: 0;
     border: none;
     border-radius: 0;
     background: transparent;
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #382719;
+    border: 2px solid #F5DEB3;
+    border-radius: 50%;
+    background-size: 60%;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
 }
 
 .carousel img {
@@ -271,7 +287,6 @@ button.sidebar-toggle {
 
 /* MAGIC EFFECT tehty AI avulla */
 .magic-effect {
-    float: center;
     position: relative;
     z-index: 1;
 
@@ -369,24 +384,84 @@ button.sidebar-toggle {
     border: 5px solid #090909;
 }
 
+/* Taustavideo */
 .video-container video {
+    position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
+    z-index: 0;
 }
 
-.video-teksti {
+/* Karuselli videon päälle */
+.video-container .carousel {
+    position: relative;
+    z-index: 1;
+    height: 100%;
+    width: 60%;
+}
+
+.video-container .carousel-inner,
+.video-container .carousel-item {
+    height: 100%;
+}
+
+/* Karusellin kuvat */
+.video-container .carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 15, 1));
+}
+
+
+
+/* Mopsivideo-teksti */
+.mopsivideo-teksti {
     position: absolute;
     top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 35%;
+    z-index: 2;
+}
+
+.mopsivideo-teksti h1 {
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    font-size: 4rem;
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+.huskyvideo-teksti h1 {
+    position: absolute;
+    top: 50%;
+    bottom: 20%;
     left: 50%;
     transform: translate(-50%, -50%);
     color: white;
     font-family: 'Times New Roman', Times, serif;
     text-align: center;
     z-index: 2;
+    font-size: 4rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
-.video-teksti h1 {
-    font-size: 60px;
+
+
+.pitvideo-teksti h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    bottom: 20%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    z-index: 2;
+    font-size: 4rem;
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 .video-overlay {
