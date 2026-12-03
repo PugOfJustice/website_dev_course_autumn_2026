@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projekti koirista</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body class="paperi-tausta">
+<!-- sivupalkki -->
+ <button class="btn sidebar-toggle oma-nappi" type="button"
+    data-bs-toggle="offcanvas"
+    data-bs-target="#staticBackdrop"
+    aria-controls="staticBackdrop">
+    ☰
+</button>
+<div class="offcanvas offcanvas-start" role="dialog" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title titteli" id="staticBackdropLabel">Miksi tämä aihe?</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body kroppa">
+    <div>
+      Inspiraatiota hieman spesifiin aiheeseen sain rakkaudestani pelejä ja eläimiä kohtaan. Mediassa on paljon eläinvetoisia tarinoita ja hahmoja, joista ideoita saattaa vyörytä.
+
+      <div class="noppa">
+      <img src="noppa.png" alt="Noppa">
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- yläkulman navbar -->
+    <nav class="navbar navbar-expand-lg oma-navbar">
+  <div class="container-fluid">
+    <a class="nav-link koti-painike" href="index.html">Koti</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link bullinkki" href="pitbull.html">Pitbull</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link mopsilinkki" href="mopsi.html">Mopsi</a>
+        </li>
+        <li class="nav-item">
+         <a class="nav-link huskylinkki" href="husky.html">Husky</a>
+        </li>
+         <li class="nav-item">
+         <a class="nav-link Kyselylinkki" href="kysely.html">Mikä koira olet?</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+    <div class="container quiz-container">
+    <div class="quiz-header">
+        <h2>Oletko Husky, Mopsi vai Pitbull?</h2>
+        <p>Vastaa kysymyksiin:</p>
+    </div>
+
+    <div id="quiz">
+        <div class="quiz-question">
+            <p id="question">Loading question...</p>
+        </div>
+        <div id="options" class="list-group">
+            <!-- Options will go here -->
+        </div>
+        <button id="next-button" class="btn btn-primary mt-3">Next Question</button>
+    </div>
+
+    <div id="result" class="result">
+    <h3 id="result-title"></h3>
+    <p id="result-description"></p>
+    <button id="retry-button" class="btn btn-secondary">Yritä uudelleen</button>
+</div>
+</div>
+  <footer>
+  <p>Copyright 2026</p>
+</footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

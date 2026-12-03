@@ -17,33 +17,8 @@ footer {
     padding: 20px;
     font-family: 'Times New Roman', Times, serif;
 }
-
-
-
-.mopsilinkki{
-    color: black;
-    font-family: 'Times New Roman', Times, serif;
-    font-size:large
-}
-.huskylinkki{
-    color: black;
-    font-family: 'Times New Roman', Times, serif;
-    font-size:large
-}
 /*mopsi teksti*/
 
-.mopsi-textbox {
-    background-color: rgba(245, 222, 179, 0.9);
-    padding: 30px;
-    margin: 40px 0;
-    width: 100%;
-    box-sizing: border-box;
-    border: 3px solid #79552f;
-    border-radius: 0;
-    color: #382719;
-    font-family: Georgia, serif;
-    line-height: 1.8;
-}
 .mopsi-teksti p {
     text-align: center;
     font-size: 1.2rem;
@@ -52,12 +27,6 @@ footer {
     max-width: 800px;
 }
 
-
-.bullinkki{
-    color: black;
-    font-family: 'Times New Roman', Times, serif;
-    font-size:large
-}
 
 h2{
     text-align: center;
@@ -124,14 +93,20 @@ h3 {
 }
 
 /* Kaikki navbarin linkit */
-.oma-navbar .nav-link,
 .oma-navbar .navbar-link {
     color: #382719;
     text-decoration: none;
     padding: 10px 8px;
     transition: 0.3s;
 }
-
+.oma-navbar .nav-link {
+    line-height: 1.5;
+    font-size: 1.3rem;
+    font-family:'Times New Roman', Times, serif;
+    display: flex;
+    align-items: center;
+    color: black
+}
 /* Linkkien välit */
 .oma-navbar .navbar-nav {
     gap: 20px;
@@ -511,19 +486,25 @@ button.sidebar-toggle {
 .bull-tekstilista {
     width: 40%;
     margin-top: 40px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
 }
 
 .bull-tekstilista h2 {
     font-size: 2.5rem;
     text-align: center;
     margin: 0 0 30px 0;
+    margin-top: 20px;
 }
 
 .bull-tekstilista ul {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     line-height: 2;
     padding-left: 40px;
     margin: 0;
+    margin-bottom: 50px;
+    
 }
 .bull-tekstivasen {
     width: 40%;
@@ -557,7 +538,7 @@ button.sidebar-toggle {
 }
 
 .mopsi-tekstilista ul {
-    font-size: 1.3rem;
+    font-size: 1.1rem;
     line-height: 2;
     padding-left: 40px;
     margin: 0;
@@ -579,12 +560,16 @@ button.sidebar-toggle {
     width: 40%;
     margin-top: 40px;
     margin-left: 100px;
+    background-color: #ffe1b3;
+    border: 2px solid #8B4513;
+    border-radius: 15px;
 }
 
 .husky-tekstilista h2 {
     font-size: 2.5rem;
     text-align: center;
     margin: 0 0 30px 0;
+    margin-top: 20px;
 }
 
 .husky-tekstilista ul {
@@ -592,6 +577,7 @@ button.sidebar-toggle {
     line-height: 2;
     padding-left: 40px;
     margin: 0;
+    margin-bottom: 20px;
 }
 .husky-tekstivasen {
     width: 40%;
@@ -698,4 +684,88 @@ textarea {
         top:70%;
     }
 }
+
+/*kysely*/
+}
+.quiz-container {
+    margin-top: 50px;
+    max-width: 600px;
+}
+
+.quiz-header {
+    text-align: center;
+}
+
+.quiz-question {
+    font-size: 1.5rem;
+    font-family:'Times New Roman', Times, serif
+}
+
+.quiz-option {
+    cursor: pointer;
+    background-color: white;
+    font-family:'Times New Roman', Times, serif
+}
+
+
+.result {
+    display: none;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Koiratestin ulkoasu */
+.quiz-container {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #F5DEB3;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.quiz-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.quiz-header h2 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.quiz-header p {
+    font-size: 1.1rem;
+    margin-bottom: 50px;
+}
+
+.quiz-option {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px !important;
+    cursor: pointer;
+}
+
+#next-button {
+    margin-top: 15px;
+}
+
+.result {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+
+.result h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+.quiz-option.active {
+    background-color: #ffffff;
+    border-color: #8B4513;
+    color: black;
+}
+#next-button {
+    background-color:#382719;
+    border-color:#000000;
 }
