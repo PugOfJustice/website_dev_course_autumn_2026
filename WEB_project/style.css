@@ -595,14 +595,34 @@ button.sidebar-toggle {
     .husky-tekstivierekkain {
         flex-direction: column;
     }
+    /* Navbarin linkit keskelle */
+.oma-navbar .navbar-collapse {
+    text-align: center;
+}
+
+.oma-navbar .navbar-nav {
+    width: 100%;
+    align-items: center;
+}
+
+.oma-navbar .nav-item {
+    width: 100%;
+    text-align: center;
+}
+
+.oma-navbar .nav-link {
+    justify-content: center;
+}
+
     /* Sivupaneelin nappi pienellä näytöllä */
-@media (max-width: 768px) {
     .sidebar-toggle {
         height: 120px;
         font-size: 0.8rem;
         padding: 5px;
         top: 40%;
     }
+    
+
 
     button.sidebar-toggle {
         border-width: 2px;
@@ -683,10 +703,11 @@ textarea {
     .video-overlay.pitbullkuva{
         top:70%;
     }
+    
 }
 
+
 /*kysely*/
-}
 .quiz-container {
     margin-top: 50px;
     max-width: 600px;
